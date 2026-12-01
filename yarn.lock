@@ -923,7 +923,7 @@ __metadata:
     "@fortawesome/vue-fontawesome": "npm:^3.3.3"
     "@gip-recia/ui": "npm:^1.1.0"
     "@intlify/unplugin-vue-i18n": "npm:^11.2.8"
-    "@tsconfig/node24": "npm:^24.0.5"
+    "@tsconfig/node24": "npm:^24.0.6"
     "@types/node": "npm:^24"
     "@types/regenerator-runtime": "npm:^0"
     "@typescript/native": "npm:typescript@^7.0.2"
@@ -958,7 +958,7 @@ __metadata:
     "@fortawesome/vue-fontawesome": "npm:^3.3.3"
     "@gip-recia/ui": "npm:^1.1.0"
     "@intlify/unplugin-vue-i18n": "npm:^11.2.8"
-    "@tsconfig/node24": "npm:^24.0.5"
+    "@tsconfig/node24": "npm:^24.0.6"
     "@types/node": "npm:^24"
     "@types/regenerator-runtime": "npm:^0"
     "@typescript/native": "npm:typescript@^7.0.2"
@@ -1708,10 +1708,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node24@npm:^24.0.5":
-  version: 24.0.5
-  resolution: "@tsconfig/node24@npm:24.0.5"
-  checksum: 10/d7b57e0a2065d00b219119746e668016a15547fac5a9c3ac766d0913b543b937dc69d6c9fa703ed32ab559a4bb5f87438fea3cdc0eee96f0bf14adff0829cb77
+"@tsconfig/node24@npm:^24.0.6":
+  version: 24.0.6
+  resolution: "@tsconfig/node24@npm:24.0.6"
+  checksum: 10/71dda851caf234c911be4e60def5f69de3e0f2583a4c015451c6f773c89fe6d8e727af4d9e41bdd85d2dcfd5b08fc692f7e40fbd8841b1f3cc7b3209655e7919
   languageName: node
   linkType: hard
 
