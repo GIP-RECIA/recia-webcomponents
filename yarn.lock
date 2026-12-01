@@ -930,7 +930,7 @@ __metadata:
     "@uportal/open-id-connect": "npm:^1.40.2"
     "@vitejs/plugin-vue": "npm:^6.0.11"
     "@vue/tsconfig": "npm:^0.9.1"
-    "@vueuse/core": "npm:^15.0.0"
+    "@vueuse/core": "npm:^15.1.0"
     axios: "npm:^1.21.1"
     dotenv-checker: "npm:^1.1.7"
     eslint: "npm:^10.16.0"
@@ -1823,10 +1823,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/web-bluetooth@npm:^0.0.21":
-  version: 0.0.21
-  resolution: "@types/web-bluetooth@npm:0.0.21"
-  checksum: 10/f8796dc9f67ee556a2c895ee7d6c4f62b2a8c52963c3d5e81a2938d3313130f9f7330ff82a6a3dceb63217ba615020e1d4cca8842d469ba6d8ac782853d47d0d
+"@types/web-bluetooth@npm:^0.0.22":
+  version: 0.0.22
+  resolution: "@types/web-bluetooth@npm:0.0.22"
+  checksum: 10/5d893806d4f7818831ce5727de6477fff4374082cbfb07ac46b19491bd3d446abcbce5fe07677c39aa9ccee39a998018c0e321a76ba8a68f95e7b518095a0560
   languageName: node
   linkType: hard
 
@@ -2415,32 +2415,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vueuse/core@npm:^15.0.0":
-  version: 15.0.0
-  resolution: "@vueuse/core@npm:15.0.0"
+"@vueuse/core@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "@vueuse/core@npm:15.1.0"
   dependencies:
-    "@types/web-bluetooth": "npm:^0.0.21"
-    "@vueuse/metadata": "npm:15.0.0"
-    "@vueuse/shared": "npm:15.0.0"
+    "@types/web-bluetooth": "npm:^0.0.22"
+    "@vueuse/metadata": "npm:15.1.0"
+    "@vueuse/shared": "npm:15.1.0"
   peerDependencies:
     vue: ^3.5.0
-  checksum: 10/7fb273ae99f72b8f8bb9e845de032afe37996adf85dd0c8e20a3f464cd9ec336e2c105bda65c5d6a26726f54cb387c32ff04395df66f215e590566d3abb36f51
+  checksum: 10/ee28de6868b461d192e0bde949c0bd402901284f9905f8fc38997ce120c2ae3148be244fd28463a58c07920131da9669d64fdc70cae183601cf9b1f10f774b8d
   languageName: node
   linkType: hard
 
-"@vueuse/metadata@npm:15.0.0":
-  version: 15.0.0
-  resolution: "@vueuse/metadata@npm:15.0.0"
-  checksum: 10/1c59a0a58820d4067337d3eb68c215336e6a5da17df9314263aca6ba14ea70ecc0d16656300fc8cad5bafc93bb7a6c9854bdec75a6013cc196f31fc1af3183c4
+"@vueuse/metadata@npm:15.1.0":
+  version: 15.1.0
+  resolution: "@vueuse/metadata@npm:15.1.0"
+  checksum: 10/b6dd9aca864177776c97cb17bc8c1d2379b6ca87c83285dadb22e577eff4ea74076bac85c224541806a4b3d40c9576faa888811a72b65f26f76183c7bc3ed5c4
   languageName: node
   linkType: hard
 
-"@vueuse/shared@npm:15.0.0":
-  version: 15.0.0
-  resolution: "@vueuse/shared@npm:15.0.0"
+"@vueuse/shared@npm:15.1.0":
+  version: 15.1.0
+  resolution: "@vueuse/shared@npm:15.1.0"
   peerDependencies:
     vue: ^3.5.0
-  checksum: 10/075af135629bcc0a4d69570709af44a17d6f1c4fa8270d5731b01c87cfef8730d73b1307f8f8c2728d87121b0ae36bba8d4b9199aaec4b72fdbf586dd39ccf2c
+  checksum: 10/e4b022e0727b22cc59ef58576ad9df0d65cac25df8226d00d6207008a531cca94958e2f94c9ee56015da03835a926c9aea1b834cfa274056781729fa147219fd
   languageName: node
   linkType: hard
 
