@@ -943,7 +943,7 @@ __metadata:
     typescript: "npm:@typescript/typescript6@^6.0.2"
     vite: "npm:^8.4.0"
     vue: "npm:^3.5.44"
-    vue-i18n: "npm:^11.4.17"
+    vue-i18n: "npm:^11.4.24"
     vue-tsc: "npm:^3.3.14"
   languageName: unknown
   linkType: soft
@@ -978,7 +978,7 @@ __metadata:
     typescript: "npm:@typescript/typescript6@^6.0.2"
     vite: "npm:^8.4.0"
     vue: "npm:^3.5.44"
-    vue-i18n: "npm:^11.4.17"
+    vue-i18n: "npm:^11.4.24"
     vue-tsc: "npm:^3.3.14"
     vue3-toastify: "npm:^0.2.9"
     vuejs-clipper: "npm:^4.1.0"
@@ -1053,28 +1053,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@intlify/core-base@npm:11.4.17":
-  version: 11.4.17
-  resolution: "@intlify/core-base@npm:11.4.17"
+"@intlify/core-base@npm:11.4.24":
+  version: 11.4.24
+  resolution: "@intlify/core-base@npm:11.4.24"
   dependencies:
-    "@intlify/devtools-types": "npm:11.4.17"
-    "@intlify/message-compiler": "npm:11.4.17"
-    "@intlify/shared": "npm:11.4.17"
-  checksum: 10/e3e74bb46b82b791c1184019192038fd5a9dc15a857c6ecd2b24ab4059f94f64c105c02f95064ba2ffec175da0848bea4995beee4d69f4adc924d831ab8965a5
+    "@intlify/devtools-types": "npm:11.4.24"
+    "@intlify/message-compiler": "npm:11.4.24"
+    "@intlify/shared": "npm:11.4.24"
+  checksum: 10/bbe6b6269fc5766c6ca299f3de0120c914a6bcf59629dcbed4a630d6b33a00921cefef19a5e8b4f08bb2c7665b2bd88e9ae5792a80480a08d4604c2fb3f2a7db
   languageName: node
   linkType: hard
 
-"@intlify/devtools-types@npm:11.4.17":
-  version: 11.4.17
-  resolution: "@intlify/devtools-types@npm:11.4.17"
+"@intlify/devtools-types@npm:11.4.24":
+  version: 11.4.24
+  resolution: "@intlify/devtools-types@npm:11.4.24"
   dependencies:
-    "@intlify/core-base": "npm:11.4.17"
-    "@intlify/shared": "npm:11.4.17"
-  checksum: 10/18e2428840a917bdb074f7974bfc30900801280f11796d5562a7d2e18931c9c26ff125ba3b630d66af13ee35b426957d568779c860a9e63d0b494a60d1f60044
+    "@intlify/core-base": "npm:11.4.24"
+    "@intlify/shared": "npm:11.4.24"
+  checksum: 10/6f843b8590ce743e74774320e8bc89ebb533f2191da4b839dffc6eddc3dac2be55a2f24a19187f3bd85717792de8e33c9d5ad2021eb32e55b4d5e1feea2fecf7
   languageName: node
   linkType: hard
 
-"@intlify/message-compiler@npm:11.4.17, @intlify/message-compiler@npm:~11.4.15":
+"@intlify/message-compiler@npm:11.4.24":
+  version: 11.4.24
+  resolution: "@intlify/message-compiler@npm:11.4.24"
+  dependencies:
+    "@intlify/shared": "npm:11.4.24"
+    source-map-js: "npm:^1.2.2"
+  checksum: 10/d2735c1d6a47d2e513ae5ccd31899c56e645754770ac1feab945fa96e0d2215a69f5be32cc68699b2fac534b2806ce7dc95c62954f5aea3df59fa3f8c82ad4a1
+  languageName: node
+  linkType: hard
+
+"@intlify/message-compiler@npm:~11.4.15":
   version: 11.4.17
   resolution: "@intlify/message-compiler@npm:11.4.17"
   dependencies:
@@ -1088,6 +1098,13 @@ __metadata:
   version: 11.4.17
   resolution: "@intlify/shared@npm:11.4.17"
   checksum: 10/864a930942f91919bbdb3b5c1e2880b2bb4bfee79848adc5b246466ed5ca97a60c7898ffa2afbec366211632162fc8ad869968205ce97fae48e30ee807ada8b2
+  languageName: node
+  linkType: hard
+
+"@intlify/shared@npm:11.4.24":
+  version: 11.4.24
+  resolution: "@intlify/shared@npm:11.4.24"
+  checksum: 10/169fbf8ff4de8270ef078cfc2a362352452eedd7687dd6e3d94e325ff37a321efc7338ff5653dda13fc14fb3a1ac0e46367f375c3dc14131c7a9ab6d297980c0
   languageName: node
   linkType: hard
 
@@ -7266,17 +7283,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-i18n@npm:^11.4.17":
-  version: 11.4.17
-  resolution: "vue-i18n@npm:11.4.17"
+"vue-i18n@npm:^11.4.24":
+  version: 11.4.24
+  resolution: "vue-i18n@npm:11.4.24"
   dependencies:
-    "@intlify/core-base": "npm:11.4.17"
-    "@intlify/devtools-types": "npm:11.4.17"
-    "@intlify/shared": "npm:11.4.17"
+    "@intlify/core-base": "npm:11.4.24"
+    "@intlify/devtools-types": "npm:11.4.24"
+    "@intlify/shared": "npm:11.4.24"
     "@vue/devtools-api": "npm:^6.5.0"
   peerDependencies:
     vue: ^3.0.0
-  checksum: 10/f35bb140f5aedde3f393c1cafde757f68f453a7aa9edf0cbc755d0ccc568420f242abe5893e3ef1e90d3fd7a7d0132c815d816ac1afd9b32d95c118eef43448d
+  checksum: 10/34e8271f87f07216a4370524cd9f692ee635056a3490931a19feb4bc68147c4e6cf4d4e140036570d424bd24a0341521c60270f16dd39b713e4fff6539f1af9c
   languageName: node
   linkType: hard
 
