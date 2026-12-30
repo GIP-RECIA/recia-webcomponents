@@ -62,7 +62,7 @@
     "@vitejs/plugin-vue": "^6.0.11",
     "@vue/tsconfig": "^0.9.1",
     "@vueuse/core": "^15.1.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "dotenv-checker": "^1.1.7",
     "eslint": "^10.16.0",
     "eslint-plugin-format": "^2.0.1",
